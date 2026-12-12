@@ -10395,15 +10395,15 @@
   },
   {
     "team": "Mercer",
-    "games": 13,
-    "avg1QScored": 8.538461538461538,
-    "avg1QAllowed": 4.846153846153846,
-    "avg1HScored": 16.384615384615383,
-    "avg1HAllowed": 8.923076923076923,
-    "avgFullScored": 31.384615384615383,
-    "avgFullAllowed": 17.923076923076923,
+    "games": 14,
+    "avg1QScored": 7.928571428571429,
+    "avg1QAllowed": 5,
+    "avg1HScored": 15.428571428571429,
+    "avg1HAllowed": 10,
+    "avgFullScored": 29.357142857142858,
+    "avgFullAllowed": 19.857142857142858,
     "homeGames": 7,
-    "awayGames": 6,
+    "awayGames": 7,
     "home": {
       "games": 7,
       "avg1QScored": 9,
@@ -10414,13 +10414,13 @@
       "avgFullAllowed": 15.714285714285714
     },
     "away": {
-      "games": 6,
-      "avg1QScored": 8,
-      "avg1QAllowed": 6.5,
-      "avg1HScored": 16.5,
-      "avg1HAllowed": 12,
-      "avgFullScored": 30.333333333333332,
-      "avgFullAllowed": 20.5
+      "games": 7,
+      "avg1QScored": 6.857142857142857,
+      "avg1QAllowed": 6.571428571428571,
+      "avg1HScored": 14.571428571428571,
+      "avg1HAllowed": 13.714285714285714,
+      "avgFullScored": 26.428571428571427,
+      "avgFullAllowed": 24
     }
   },
   {
@@ -11437,23 +11437,23 @@
   },
   {
     "team": "Montana State",
-    "games": 13,
-    "avg1QScored": 7.3076923076923075,
-    "avg1QAllowed": 2.769230769230769,
-    "avg1HScored": 20.23076923076923,
-    "avg1HAllowed": 8.923076923076923,
-    "avgFullScored": 40.46153846153846,
-    "avgFullAllowed": 19.384615384615383,
-    "homeGames": 7,
+    "games": 14,
+    "avg1QScored": 7.285714285714286,
+    "avg1QAllowed": 2.5714285714285716,
+    "avg1HScored": 20.5,
+    "avg1HAllowed": 8.5,
+    "avgFullScored": 40.785714285714285,
+    "avgFullAllowed": 18.214285714285715,
+    "homeGames": 8,
     "awayGames": 6,
     "home": {
-      "games": 7,
-      "avg1QScored": 8.285714285714286,
-      "avg1QAllowed": 2.2857142857142856,
-      "avg1HScored": 21,
-      "avg1HAllowed": 10.428571428571429,
-      "avgFullScored": 43.285714285714285,
-      "avgFullAllowed": 20.428571428571427
+      "games": 8,
+      "avg1QScored": 8.125,
+      "avg1QAllowed": 2,
+      "avg1HScored": 21.375,
+      "avg1HAllowed": 9.5,
+      "avgFullScored": 43.5,
+      "avgFullAllowed": 18.25
     },
     "away": {
       "games": 6,
